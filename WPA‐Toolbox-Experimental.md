@@ -34,4 +34,9 @@ Planned/Future Commands:
 + Sudo Checking or Root Checking. SH will check if the user has used `sudo bash xyz`, this will end the script unless its ran by root without sudo.
 + One Time Boot Loader. This will download and install ALL libraries/repos for Pterodactyl/Wemx/MariaDB/PHP 8.1 (8.3 Next Update for Wemx) etc...
 
+### Update 2.2.0
+
++ TinyMC Updater, This adds the ability to replace the TinyMC API Key as when you run the Updater for Wemx, it gets overwritten and the Admin TinyMC key does NOT work as its hard coded.
+
+
 Please Leave Bug Reports on This (Currently the Toolbox is in beta as it very messy to deal with at the moment, code wise)
